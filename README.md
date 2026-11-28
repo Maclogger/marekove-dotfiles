@@ -28,6 +28,13 @@ This repository contains configurations for:
 - 🪟 **hypr** - [Hyprland](https://hyprland.org/) compositor (Wayland)
 - 💡 **ideavim** - Vim bindings for JetBrains IDEs
 - 🔧 **jetbrains** - JetBrains IDE configuration
+- 🧩 **vscode** - VS Code set up to feel like my PhpStorm: `settings.json` and `keybindings.json`
+  (`~/.config/Code/User/`). Base keymap is the *IntelliJ IDEA Keybindings* extension;
+  `keybindings.json` adds my `MyConfig` keymap changes on top (Ctrl+E files, Ctrl+G commit, Ctrl+T terminal,
+  Ctrl+W close tab, Alt+J/K move line, Ctrl+H/L splits…). The `vim.*` settings are `.ideavimrc`
+  translated for the Vim extension (Space leader, Harpoon via *vscode-harpoon*, `sv`/`sh`, `Shift+H/L`,
+  `úd`/`äd`, `sethandler` → `vim.handleKeys`). `extensions.txt` lists the installed extensions
+  (`xargs -n1 code --install-extension < vscode/extensions.txt`). Stow with `stow --no-folding vscode`
 - ✏️ **nvim** - [Neovim](https://neovim.io/) configuration
 - 🖥️ **tmux** - terminal multiplexer
 - 🎨 **omarchy** - Omarchy shell: `shell.json` (bar layout), `shell.toml` (font size)
