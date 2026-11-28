@@ -56,6 +56,9 @@ keybind = shift+insert=paste_from_clipboard
 keybind = ctrl+equal=increase_font_size:1
 keybind = ctrl+plus=increase_font_size:1
 keybind = ctrl+minus=decrease_font_size:1
+# Keypad minus: sent by the MX Master thumb wheel (logid). ctrl+minus is the main-row
+# key only, while ctrl+plus matches the "+" character and so covers the keypad too.
+keybind = ctrl+numpad_subtract=decrease_font_size:1
 keybind = ctrl+zero=reset_font_size
 
 # Reload this file
